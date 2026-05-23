@@ -1,3 +1,11 @@
+const modules = [
+  {num:'Module 01', title:'Safe AI fundamentals', body:'Build confidence, tool judgment, and red/yellow/green data boundaries before touching broker-sensitive work.', artifacts:['Personal AI use policy','Safe prompt pattern','ChatGPT vs Copilot map']},
+  {num:'Module 02', title:'Broker workflow toolkit', body:'Convert AI from novelty into repeatable producer execution: prospect research, renewal prep, carrier stories, and follow-up.', artifacts:['15-minute prospect checklist','Renewal prep template','Human follow-up emails']},
+  {num:'Module 03', title:'Trade vertical intelligence', body:'Learn what AI and tech change inside contractor operations, then translate that into sharper discovery.', artifacts:['10 trade question banks','AI/risk signal map','Red-flag prompts']},
+  {num:'Module 04', title:'Client advisory mode', body:'Package AI risk into plain-English client conversations around documentation, QA, vendor review, privacy, and approval trails.', artifacts:['Contractor AI risk memo','AI readiness audit','Objection role-play scripts']},
+  {num:'Module 05', title:'Operating system', body:'Finalize the reusable assets and weekly rhythm so Josh can keep compounding after the 30-day sprint.', artifacts:['Prompt library','Broker dashboard concept','Final meeting simulation']}
+];
+
 const verticals = [
   {name:'Excavating', signal:'GPS/machine control, earthwork takeoff, utility locating, fleet telematics, before-backfill photo documentation.', ask:'How do you document underground work before it disappears, and who reviews AI/GPS-derived quantities before they become billable scope?'},
   {name:'General Contracting', signal:'Bid leveling, RFIs, submittals, scheduling, safety tracking, document control, contract review support.', ask:'Where does AI touch subcontractor coordination, contract language, or project documentation — and what approval trail exists?'},
@@ -54,6 +62,20 @@ const weeks = [
   ]}
 ];
 
+
+function renderModules(){
+  const target = document.getElementById('moduleGrid');
+  if(!target) return;
+  target.innerHTML = modules.map(m => `
+    <article class="module-card">
+      <div class="module-num">${m.num}</div>
+      <h3>${m.title}</h3>
+      <p>${m.body}</p>
+      <ul class="artifact-list">${m.artifacts.map(a => `<li>${a}</li>`).join('')}</ul>
+    </article>
+  `).join('');
+}
+
 function renderVerticals(){
   document.getElementById('verticals').innerHTML = verticals.map(v => `
     <article class="vertical-card">
@@ -77,5 +99,6 @@ function renderProgram(active=0){
   tabs.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => renderProgram(Number(btn.dataset.week))));
 }
 
+renderModules();
 renderVerticals();
 renderProgram();
