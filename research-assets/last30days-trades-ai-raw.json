@@ -1,0 +1,476 @@
+{
+  "artifacts": {
+    "grounding": []
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://youtube.com/watch?v=f0mkpcpzpjk"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://youtube.com/watch?v=f0mkpcpzpjk"
+      ],
+      "score": 42.242063492063494,
+      "sources": [
+        "youtube"
+      ],
+      "title": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/interstellarkinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/interstellarkinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered"
+      ],
+      "score": 39.16459016393443,
+      "sources": [
+        "reddit"
+      ],
+      "title": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab"
+    },
+    {
+      "candidate_ids": [
+        "https://youtube.com/watch?v=vr5g1wbabmg"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://youtube.com/watch?v=vr5g1wbabmg"
+      ],
+      "score": 35.27459016393443,
+      "sources": [
+        "youtube"
+      ],
+      "title": "NEVER Break Down A Bid For A Customer - Here's Why"
+    },
+    {
+      "candidate_ids": [
+        "https://youtube.com/watch?v=xqhctnd-jgk"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://youtube.com/watch?v=xqhctnd-jgk"
+      ],
+      "score": 5.177419354838709,
+      "sources": [
+        "youtube"
+      ],
+      "title": "Advantages of robotics in construction: AI in Drywall Installer"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-05-23T01:42:03.078633+00:00",
+  "items_by_source": {
+    "reddit": [
+      {
+        "body": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab\nStarbucks terminated its AI powered automated inventory counting program across all North American stores this week, just 9 months after CEO Brian Niccol deployed it chain-wide as part of his strategy to address the persistent product shortages he had publicly blamed for hurting sales. An internal company newsletter dated Monday and reviewed by Reuters stated simply that \u201cEffective immediately, Automated Counting will be discontinued,\u201d with beverage components reverting to the same manual counti",
+        "container": "InterstellarKinetics",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 76,
+          "score": 2575,
+          "upvote_ratio": 0.98
+        },
+        "engagement_score": 13,
+        "freshness": 97,
+        "item_id": "R4",
+        "local_rank_score": 0.353,
+        "local_relevance": 0.15,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-05-22",
+        "relevance_hint": 0.752,
+        "snippet": "Starbucks terminated its AI powered automated inventory counting program across all North American stores this week, just 9 months after CEO Brian Niccol deployed it chain-wide as part of his strategy to address the persistent product shortages he had publicly blamed for hurting sales. An internal company newsletter dated Monday and reviewed by Reuters stated simply that \u201cEffective immediately, Au",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab",
+        "url": "https://www.reddit.com/r/InterstellarKinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered/",
+        "why_relevant": "Reddit public search"
+      }
+    ],
+    "youtube": [
+      {
+        "author": "Successful Contractor",
+        "body": "NEVER Break Down A Bid For A Customer - Here's Why\nShould you break down your bid for the customer when requested? What's the difference between a bid and an estimate. I'll show you exactly what works for me and why.",
+        "date_confidence": "low",
+        "engagement": {
+          "comments": 3800,
+          "likes": 14817,
+          "views": 566785
+        },
+        "engagement_score": 100,
+        "freshness": 40,
+        "item_id": "Vr5G1wBaBMg",
+        "local_rank_score": 0.395,
+        "local_relevance": 0.3,
+        "metadata": {},
+        "published_at": "2023-05-06",
+        "relevance_hint": 0.0,
+        "snippet": "NEVER Break Down A Bid For A Customer - Here's Why Should you break down your bid for the customer when requested? What's the difference between a bid and an estimate. I'll show you exactly what works for me and why.",
+        "source": "youtube",
+        "source_quality": 0.85,
+        "title": "NEVER Break Down A Bid For A Customer - Here's Why",
+        "url": "https://www.youtube.com/watch?v=Vr5G1wBaBMg",
+        "why_relevant": "YouTube: NEVER Break Down A Bid For A Customer - Here's Why"
+      },
+      {
+        "author": "Mayfair Homes",
+        "body": "Advantages of robotics in construction: AI in Drywall Installer\nThis Japan-based humanoid robot called HRP-5P can install drywall. As you can see in this video, the robot is capable of handling drywall installation.\nThe robots really are coming for our jobs in the next five years, and this one is a threat to construction workers. This robot may have a long way to go before you can leave it to install the drywall of an entire house. But it will get there eventually and take lots of jobs from you. \n\n#drywall #drywallRobot #RobotInstallDrywall #constructionRobo",
+        "date_confidence": "low",
+        "engagement": {
+          "comments": 289,
+          "likes": 856,
+          "views": 286681
+        },
+        "engagement_score": 67,
+        "freshness": 40,
+        "item_id": "xQhCtnd-jgk",
+        "local_rank_score": 0.36200000000000004,
+        "local_relevance": 0.3,
+        "metadata": {},
+        "published_at": "2018-10-07",
+        "relevance_hint": 0.22,
+        "snippet": "Advantages of robotics in construction: AI in Drywall Installer This Japan-based humanoid robot called HRP-5P can install drywall. As you can see in this video, the robot is capable of handling drywall installation. The robots really are coming for our jobs in the next five years, and this one is a threat to construction workers. This robot may have a long way to go before you can leave it to install the drywall of an entire house. But it will get there eventually and take lots of jobs from you. #drywall #drywallRobot #RobotInstallDrywall #constructionRobo",
+        "source": "youtube",
+        "source_quality": 0.85,
+        "title": "Advantages of robotics in construction: AI in Drywall Installer",
+        "url": "https://www.youtube.com/watch?v=xQhCtnd-jgk",
+        "why_relevant": "YouTube: Advantages of robotics in construction: AI in Drywall Instal"
+      },
+      {
+        "author": "Build Modern Media - Marketing For Contractors",
+        "body": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)\nBest AI Construction Estimating Software Tools in 2026: Complete Comparison & FAQs\n\nTry Handoff for free: hhttps://bit.ly/4rM77N5\n\nIf you sign-up for a free trial under my link I'll send you my Google Business Profile for General Contractor (The Blueprint For Local Domination). Just comment here and I'll send it to you!\n\nChoosing the right construction estimating software in 2026 can make or break your margins. AI estimating tools promise faster takeoffs, automated scopes, and accurate pricing \u2014",
+        "date_confidence": "low",
+        "engagement": {
+          "comments": 13,
+          "likes": 43,
+          "views": 4075
+        },
+        "engagement_score": 0,
+        "freshness": 40,
+        "item_id": "f0MkPCpZPjk",
+        "local_rank_score": 0.24950000000000003,
+        "local_relevance": 0.23,
+        "metadata": {},
+        "published_at": "2026-02-18",
+        "relevance_hint": 0.28,
+        "snippet": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week) Best AI Construction Estimating Software Tools in 2026: Complete Comparison & FAQs Try Handoff for free: hhttps://bit.ly/4rM77N5 If you sign-up for a free trial under my link I'll send you my Google Business Profile for General Contractor (The Blueprint For Local Domination). Just comment here and I'll send it to you! Choosing the right construction estimating software in 2026 can make or break your margins. AI estimating tools promise faster takeoffs, automated scopes, and accurate pricing \u2014",
+        "source": "youtube",
+        "source_quality": 0.85,
+        "title": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)",
+        "url": "https://www.youtube.com/watch?v=f0MkPCpZPjk",
+        "why_relevant": "YouTube: 6 Best AI Construction Estimating Softwares (#1 Will Save Yo"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "gpt-5.4-nano",
+    "reasoning_provider": "openai",
+    "rerank_model": "gpt-5.4-nano",
+    "x_search_backend": "xai"
+  },
+  "query_plan": {
+    "cluster_mode": "workflow",
+    "freshness_mode": "evergreen_ok",
+    "intent": "how_to",
+    "notes": [
+      "Focus on actionable workflows and risk controls for AI-assisted estimating documentation in roofing, concrete, paving, excavating, and restoration trades.",
+      "Prefer platform-titled queries that match common phrasing (e.g., 'workflow', 'risk', 'documentation', 'takeoff', 'change orders')."
+    ],
+    "raw_topic": "AI construction contractors trades roofing concrete paving excavating restoration estimating documentation risk",
+    "source_weights": {
+      "github": 0.05,
+      "hackernews": 0.05,
+      "instagram": 0.1,
+      "perplexity": 0.05,
+      "polymarket": 0.0,
+      "reddit": 0.25,
+      "tiktok": 0.15,
+      "x": 0.1,
+      "youtube": 0.25
+    },
+    "subqueries": [
+      {
+        "label": "AI estimating documentation risk",
+        "ranking_query": "How do AI construction estimating tools handle documentation risk like scope creep, change orders, and missing specs, and what controls reduce those risks?",
+        "search_query": "AI construction estimating documentation risk change orders scope creep",
+        "sources": [
+          "youtube",
+          "reddit"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-04-23",
+  "range_to": "2026-05-23",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://youtube.com/watch?v=f0mkpcpzpjk",
+      "cluster_id": "cluster-1",
+      "engagement": 0,
+      "explanation": "Directly about AI construction estimating software; likely useful for understanding features, but snippet doesn\u2019t specifically address documentation risk controls.",
+      "final_score": 42.242063492063494,
+      "freshness": 40,
+      "fun_explanation": "Salesy listicle about AI estimating software; little humor, mostly promotion.",
+      "fun_score": 28.0,
+      "item_id": "f0MkPCpZPjk",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "f0MkPCpZPjk",
+            "native_rank": 3,
+            "source": "youtube",
+            "subquery_label": "AI estimating documentation risk"
+          }
+        ]
+      },
+      "native_ranks": {
+        "AI estimating documentation risk:youtube": 3
+      },
+      "rerank_score": 55.0,
+      "rrf_score": 0.003968253968253968,
+      "snippet": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week) Best AI Construction Estimating Software Tools in 2026: Complete Comparison & FAQs Try Handoff for free: hhttps://bit.ly/4rM77N5 If you sign-up for a free trial under my link I'll send you my Google Business Profile for General Contractor (The Blueprint For Local Domination). Just comment here and I'll send it to you! Choosing the right construction estimating software in 2026 can make or break your margins. AI estimating tools promise faster takeoffs, automated scopes, and accurate pricing \u2014",
+      "source": "youtube",
+      "source_items": [
+        {
+          "author": "Build Modern Media - Marketing For Contractors",
+          "body": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)\nBest AI Construction Estimating Software Tools in 2026: Complete Comparison & FAQs\n\nTry Handoff for free: hhttps://bit.ly/4rM77N5\n\nIf you sign-up for a free trial under my link I'll send you my Google Business Profile for General Contractor (The Blueprint For Local Domination). Just comment here and I'll send it to you!\n\nChoosing the right construction estimating software in 2026 can make or break your margins. AI estimating tools promise faster takeoffs, automated scopes, and accurate pricing \u2014",
+          "date_confidence": "low",
+          "engagement": {
+            "comments": 13,
+            "likes": 43,
+            "views": 4075
+          },
+          "engagement_score": 0,
+          "freshness": 40,
+          "item_id": "f0MkPCpZPjk",
+          "local_rank_score": 0.24950000000000003,
+          "local_relevance": 0.23,
+          "metadata": {},
+          "published_at": "2026-02-18",
+          "relevance_hint": 0.28,
+          "snippet": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week) Best AI Construction Estimating Software Tools in 2026: Complete Comparison & FAQs Try Handoff for free: hhttps://bit.ly/4rM77N5 If you sign-up for a free trial under my link I'll send you my Google Business Profile for General Contractor (The Blueprint For Local Domination). Just comment here and I'll send it to you! Choosing the right construction estimating software in 2026 can make or break your margins. AI estimating tools promise faster takeoffs, automated scopes, and accurate pricing \u2014",
+          "source": "youtube",
+          "source_quality": 0.85,
+          "title": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)",
+          "url": "https://www.youtube.com/watch?v=f0MkPCpZPjk",
+          "why_relevant": "YouTube: 6 Best AI Construction Estimating Softwares (#1 Will Save Yo"
+        }
+      ],
+      "source_quality": 0.85,
+      "sources": [
+        "youtube"
+      ],
+      "subquery_labels": [
+        "AI estimating documentation risk"
+      ],
+      "title": "6 Best AI Construction Estimating Softwares (#1 Will Save You Hours A Week)",
+      "url": "https://www.youtube.com/watch?v=f0MkPCpZPjk"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/interstellarkinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered",
+      "cluster_id": "cluster-2",
+      "engagement": 13,
+      "explanation": "fallback-local-score",
+      "final_score": 39.16459016393443,
+      "freshness": 97,
+      "fun_explanation": "Funny premise (AI can\u2019t count milk) but not tightly tied to construction trades.",
+      "fun_score": 55.0,
+      "item_id": "R4",
+      "local_relevance": 0.15,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R4",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "AI estimating documentation risk"
+          }
+        ]
+      },
+      "native_ranks": {
+        "AI estimating documentation risk:reddit": 1
+      },
+      "rerank_score": 35.900000000000006,
+      "rrf_score": 0.004098360655737705,
+      "snippet": "Starbucks terminated its AI powered automated inventory counting program across all North American stores this week, just 9 months after CEO Brian Niccol deployed it chain-wide as part of his strategy to address the persistent product shortages he had publicly blamed for hurting sales. An internal company newsletter dated Monday and reviewed by Reuters stated simply that \u201cEffective immediately, Au",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab\nStarbucks terminated its AI powered automated inventory counting program across all North American stores this week, just 9 months after CEO Brian Niccol deployed it chain-wide as part of his strategy to address the persistent product shortages he had publicly blamed for hurting sales. An internal company newsletter dated Monday and reviewed by Reuters stated simply that \u201cEffective immediately, Automated Counting will be discontinued,\u201d with beverage components reverting to the same manual counti",
+          "container": "InterstellarKinetics",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 76,
+            "score": 2575,
+            "upvote_ratio": 0.98
+          },
+          "engagement_score": 13,
+          "freshness": 97,
+          "item_id": "R4",
+          "local_rank_score": 0.353,
+          "local_relevance": 0.15,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-05-22",
+          "relevance_hint": 0.752,
+          "snippet": "Starbucks terminated its AI powered automated inventory counting program across all North American stores this week, just 9 months after CEO Brian Niccol deployed it chain-wide as part of his strategy to address the persistent product shortages he had publicly blamed for hurting sales. An internal company newsletter dated Monday and reviewed by Reuters stated simply that \u201cEffective immediately, Au",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab",
+          "url": "https://www.reddit.com/r/InterstellarKinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered/",
+          "why_relevant": "Reddit public search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "AI estimating documentation risk"
+      ],
+      "title": "CANCELLED: Starbucks Has Terminated Its AI Powered Inventory System Across All Of North America, Just 9 Months After Launching It, Because It Could Not Reliably Count Or Label Basic Items Like Milk \ud83d\udeab",
+      "url": "https://www.reddit.com/r/InterstellarKinetics/comments/1tksdgm/cancelled_starbucks_has_terminated_its_ai_powered/"
+    },
+    {
+      "candidate_id": "https://youtube.com/watch?v=vr5g1wbabmg",
+      "cluster_id": "cluster-3",
+      "engagement": 100,
+      "explanation": "Bid vs estimate discussion; only indirectly related to documentation risk controls (scope creep/change orders/missing specs).",
+      "final_score": 35.27459016393443,
+      "freshness": 40,
+      "fun_explanation": "Practical bidding advice; dry, no punchline or wit.",
+      "fun_score": 22.0,
+      "item_id": "Vr5G1wBaBMg",
+      "local_relevance": 0.3,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "Vr5G1wBaBMg",
+            "native_rank": 1,
+            "source": "youtube",
+            "subquery_label": "AI estimating documentation risk"
+          }
+        ]
+      },
+      "native_ranks": {
+        "AI estimating documentation risk:youtube": 1
+      },
+      "rerank_score": 35.0,
+      "rrf_score": 0.004098360655737705,
+      "snippet": "NEVER Break Down A Bid For A Customer - Here's Why Should you break down your bid for the customer when requested? What's the difference between a bid and an estimate. I'll show you exactly what works for me and why.",
+      "source": "youtube",
+      "source_items": [
+        {
+          "author": "Successful Contractor",
+          "body": "NEVER Break Down A Bid For A Customer - Here's Why\nShould you break down your bid for the customer when requested? What's the difference between a bid and an estimate. I'll show you exactly what works for me and why.",
+          "date_confidence": "low",
+          "engagement": {
+            "comments": 3800,
+            "likes": 14817,
+            "views": 566785
+          },
+          "engagement_score": 100,
+          "freshness": 40,
+          "item_id": "Vr5G1wBaBMg",
+          "local_rank_score": 0.395,
+          "local_relevance": 0.3,
+          "metadata": {},
+          "published_at": "2023-05-06",
+          "relevance_hint": 0.0,
+          "snippet": "NEVER Break Down A Bid For A Customer - Here's Why Should you break down your bid for the customer when requested? What's the difference between a bid and an estimate. I'll show you exactly what works for me and why.",
+          "source": "youtube",
+          "source_quality": 0.85,
+          "title": "NEVER Break Down A Bid For A Customer - Here's Why",
+          "url": "https://www.youtube.com/watch?v=Vr5G1wBaBMg",
+          "why_relevant": "YouTube: NEVER Break Down A Bid For A Customer - Here's Why"
+        }
+      ],
+      "source_quality": 0.85,
+      "sources": [
+        "youtube"
+      ],
+      "subquery_labels": [
+        "AI estimating documentation risk"
+      ],
+      "title": "NEVER Break Down A Bid For A Customer - Here's Why",
+      "url": "https://www.youtube.com/watch?v=Vr5G1wBaBMg"
+    },
+    {
+      "candidate_id": "https://youtube.com/watch?v=xqhctnd-jgk",
+      "cluster_id": "cluster-4",
+      "engagement": 67,
+      "explanation": "Robotics/drywall installation; not about AI estimating documentation risk.",
+      "final_score": 5.177419354838709,
+      "freshness": 40,
+      "fun_explanation": "Robots taking drywall jobs is mildly amusing, but still informational.",
+      "fun_score": 40.0,
+      "item_id": "xQhCtnd-jgk",
+      "local_relevance": 0.3,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "xQhCtnd-jgk",
+            "native_rank": 2,
+            "source": "youtube",
+            "subquery_label": "AI estimating documentation risk"
+          }
+        ]
+      },
+      "native_ranks": {
+        "AI estimating documentation risk:youtube": 2
+      },
+      "rerank_score": 5.0,
+      "rrf_score": 0.004032258064516129,
+      "snippet": "Advantages of robotics in construction: AI in Drywall Installer This Japan-based humanoid robot called HRP-5P can install drywall. As you can see in this video, the robot is capable of handling drywall installation. The robots really are coming for our jobs in the next five years, and this one is a threat to construction workers. This robot may have a long way to go before you can leave it to install the drywall of an entire house. But it will get there eventually and take lots of jobs from you. #drywall #drywallRobot #RobotInstallDrywall #constructionRobo",
+      "source": "youtube",
+      "source_items": [
+        {
+          "author": "Mayfair Homes",
+          "body": "Advantages of robotics in construction: AI in Drywall Installer\nThis Japan-based humanoid robot called HRP-5P can install drywall. As you can see in this video, the robot is capable of handling drywall installation.\nThe robots really are coming for our jobs in the next five years, and this one is a threat to construction workers. This robot may have a long way to go before you can leave it to install the drywall of an entire house. But it will get there eventually and take lots of jobs from you. \n\n#drywall #drywallRobot #RobotInstallDrywall #constructionRobo",
+          "date_confidence": "low",
+          "engagement": {
+            "comments": 289,
+            "likes": 856,
+            "views": 286681
+          },
+          "engagement_score": 67,
+          "freshness": 40,
+          "item_id": "xQhCtnd-jgk",
+          "local_rank_score": 0.36200000000000004,
+          "local_relevance": 0.3,
+          "metadata": {},
+          "published_at": "2018-10-07",
+          "relevance_hint": 0.22,
+          "snippet": "Advantages of robotics in construction: AI in Drywall Installer This Japan-based humanoid robot called HRP-5P can install drywall. As you can see in this video, the robot is capable of handling drywall installation. The robots really are coming for our jobs in the next five years, and this one is a threat to construction workers. This robot may have a long way to go before you can leave it to install the drywall of an entire house. But it will get there eventually and take lots of jobs from you. #drywall #drywallRobot #RobotInstallDrywall #constructionRobo",
+          "source": "youtube",
+          "source_quality": 0.85,
+          "title": "Advantages of robotics in construction: AI in Drywall Installer",
+          "url": "https://www.youtube.com/watch?v=xQhCtnd-jgk",
+          "why_relevant": "YouTube: Advantages of robotics in construction: AI in Drywall Instal"
+        }
+      ],
+      "source_quality": 0.85,
+      "sources": [
+        "youtube"
+      ],
+      "subquery_labels": [
+        "AI estimating documentation risk"
+      ],
+      "title": "Advantages of robotics in construction: AI in Drywall Installer",
+      "url": "https://www.youtube.com/watch?v=xQhCtnd-jgk"
+    }
+  ],
+  "topic": "AI construction contractors trades roofing concrete paving excavating restoration estimating documentation risk",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
